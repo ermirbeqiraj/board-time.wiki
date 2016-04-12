@@ -1,6 +1,5 @@
 <h3>Welcome to the board-time wiki!<h3>
 
-Getting Started
 If this is very first time for you running this project, use the default credentials provided at the web.config for logging into the app.
 Now-Code-It is a web application based on Asp.Net Mvc 5 for managing work progress on your project by:
 
