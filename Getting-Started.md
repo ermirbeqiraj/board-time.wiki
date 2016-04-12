@@ -23,5 +23,9 @@ To get started you need to modify your Kanban board columns and task categories 
 By default it looks like : 
 
 _[to continue]_
+_[image here]_
 
-
+The default values for board columns are : 
+_Backlog,Ready,Work in progress,Done,Tested_.
+The default options for task categories are : 
+_Feauture,Bug,Question_.
