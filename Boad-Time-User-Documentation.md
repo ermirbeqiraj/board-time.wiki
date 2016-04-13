@@ -38,8 +38,7 @@ To get started you need to modify your Kanban board columns and task categories 
 The default values are like this :
 
 
-<div class="col-md-12">![](~/Content/image/Kanban.png "Task Board")</div>
-
+![Kanban Board](https://github.com/ermirbeqiraj/board-time/blob/master/MvcToDo/Content/image/Kanban.png)
 
 
 The default values for board columns are : **Backlog,Ready,Work in progress,Done,Tested**  
@@ -186,7 +185,7 @@ On task creation view there are default values selected for categories and mode,
 
 There are two options for displaying tasks _Kanban Board_ and _List_.
 
-![Task List](~/Content/image/List.png "Task List")
+![Task List](https://github.com/ermirbeqiraj/board-time/blob/master/MvcToDo/Content/image/List.png)
 
 
 
@@ -203,7 +202,7 @@ In this task manager there is a section where users can comunicate with each oth
 This is implemented using the awesome [SignalR](http://www.asp.net/signalr)  
 In the right side of page is the panel of users. All users will be appeared here and not just the _team_ members.
 
-![](~/Content/image/chat.png "Chat page")
+![Chat Page](https://github.com/ermirbeqiraj/board-time/blob/master/MvcToDo/Content/image/chat.png)
 
 
 If the chat page is not in focus the user will be noticed by a web notification and a beep sound in case a message arrives. The conversation is one by one and the messages are saved. _Note that the sent message will be saved even when a user is not online, and will be retrieved when it selects the sender in users panel._
